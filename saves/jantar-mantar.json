@@ -3880,15 +3880,15 @@
       "GUID": "95eb0e",
       "Name": "Custom_Token",
       "Transform": {
-        "posX": -34.5645,
-        "posY": 1.06000006,
-        "posZ": -19.3664551,
+        "posX": -24.58939,
+        "posY": 1.06,
+        "posZ": -23.54208,
         "rotX": -1.36944829e-08,
         "rotY": 179.98,
         "rotZ": -4.67000433e-07,
-        "scaleX": 3.69999647,
+        "scaleX": 3.7,
         "scaleY": 1.0,
-        "scaleZ": 3.69999647
+        "scaleZ": 3.7
       },
       "Nickname": "",
       "Description": "",
@@ -3905,7 +3905,7 @@
       },
       "LayoutGroupSortIndex": 0,
       "Value": 0,
-      "Locked": true,
+      "Locked": false,
       "Grid": true,
       "Snap": true,
       "IgnoreFoW": false,
@@ -4499,15 +4499,15 @@
       "GUID": "953d57",
       "Name": "Custom_Token",
       "Transform": {
-        "posX": -18.062727,
-        "posY": 1.36249971,
-        "posZ": 4.82211161,
+        "posX": -17.44231,
+        "posY": 1.51,
+        "posZ": -0.09444,
         "rotX": 5.567772e-06,
-        "rotY": 179.987732,
+        "rotY": 179.98773,
         "rotZ": -3.951725e-06,
-        "scaleX": 0.2726324,
+        "scaleX": 0.27263,
         "scaleY": 1.0,
-        "scaleZ": 0.2726324
+        "scaleZ": 0.27263
       },
       "Nickname": "",
       "Description": "",
@@ -4556,15 +4556,15 @@
       "GUID": "233e03",
       "Name": "Custom_Token",
       "Transform": {
-        "posX": -18.3299,
-        "posY": 1.36249959,
-        "posZ": 6.11713648,
+        "posX": -16.02876,
+        "posY": 1.51,
+        "posZ": 5.16887,
         "rotX": 2.83826921e-06,
-        "rotY": 179.972977,
+        "rotY": 179.97298,
         "rotZ": -6.06103129e-07,
-        "scaleX": 0.2726324,
+        "scaleX": 0.27263,
         "scaleY": 1.0,
-        "scaleZ": 0.2726324
+        "scaleZ": 0.27263
       },
       "Nickname": "",
       "Description": "",
@@ -4613,15 +4613,15 @@
       "GUID": "60fdc3",
       "Name": "Custom_Token",
       "Transform": {
-        "posX": -16.1762314,
-        "posY": 1.40524971,
-        "posZ": 4.84365225,
+        "posX": -18.90412,
+        "posY": 1.51,
+        "posZ": 4.29099,
         "rotX": 353.111542,
-        "rotY": 180.166122,
+        "rotY": 180.16612,
         "rotZ": 357.487335,
-        "scaleX": 0.2726324,
+        "scaleX": 0.27263,
         "scaleY": 1.0,
-        "scaleZ": 0.2726324
+        "scaleZ": 0.27263
       },
       "Nickname": "",
       "Description": "",
@@ -4670,15 +4670,15 @@
       "GUID": "79982e",
       "Name": "Custom_Token",
       "Transform": {
-        "posX": -18.90737,
-        "posY": 1.36249971,
-        "posZ": 3.52788115,
+        "posX": -12.95035,
+        "posY": 2.01,
+        "posZ": -0.25112,
         "rotX": 4.079576e-06,
-        "rotY": 179.966415,
+        "rotY": 179.96641,
         "rotZ": 2.53245548e-06,
-        "scaleX": 0.2726324,
+        "scaleX": 0.27263,
         "scaleY": 1.0,
-        "scaleZ": 0.2726324
+        "scaleZ": 0.27263
       },
       "Nickname": "",
       "Description": "",
@@ -5810,15 +5810,15 @@
       "GUID": "5efb34",
       "Name": "Custom_Tile",
       "Transform": {
-        "posX": -17.3050442,
-        "posY": 1.06000006,
-        "posZ": 3.11921644,
+        "posX": -14.02328,
+        "posY": 1.51,
+        "posZ": -1.2998,
         "rotX": -4.41723273e-07,
-        "rotY": 180.021942,
+        "rotY": 180.02194,
         "rotZ": -4.777041e-07,
-        "scaleX": 0.7602123,
+        "scaleX": 0.76021,
         "scaleY": 1.0,
-        "scaleZ": 0.7602123
+        "scaleZ": 0.76021
       },
       "Nickname": "1",
       "Description": "",
@@ -5867,15 +5867,15 @@
       "GUID": "a2dc53",
       "Name": "Custom_Tile",
       "Transform": {
-        "posX": -15.8736477,
-        "posY": 1.06000006,
-        "posZ": 3.65224719,
+        "posX": -13.97282,
+        "posY": 1.51,
+        "posZ": -2.96003,
         "rotX": -0.00139182538,
-        "rotY": 180.043823,
+        "rotY": 180.04382,
         "rotZ": 0.000169299616,
-        "scaleX": 0.7602123,
+        "scaleX": 0.76021,
         "scaleY": 1.0,
-        "scaleZ": 0.7602123
+        "scaleZ": 0.76021
       },
       "Nickname": "1",
       "Description": "",
@@ -7858,15 +7858,15 @@
       "GUID": "eb3be8",
       "Name": "Deck",
       "Transform": {
-        "posX": -16.2180061,
-        "posY": 1.07721162,
-        "posZ": 18.93689,
+        "posX": -12.8841,
+        "posY": 1.07721,
+        "posZ": 17.82559,
         "rotX": -6.24721537e-08,
-        "rotY": 180.010757,
+        "rotY": 255.0,
         "rotZ": 7.351747e-08,
-        "scaleX": 1.34999979,
-        "scaleY": 1.0,
-        "scaleZ": 1.34999979
+        "scaleX": 2.63077,
+        "scaleY": 1.94872,
+        "scaleZ": 2.63077
       },
       "Nickname": "",
       "Description": "",
@@ -11646,15 +11646,15 @@
       "GUID": "ef424c",
       "Name": "Custom_Model",
       "Transform": {
-        "posX": -22.2195911,
-        "posY": 1.013852,
-        "posZ": 16.6540813,
+        "posX": -23.31624,
+        "posY": 1.51,
+        "posZ": 14.6628,
         "rotX": -3.338647e-07,
         "rotY": 180.03154,
         "rotZ": -2.44222747e-07,
-        "scaleX": 0.825000167,
-        "scaleY": 0.825000167,
-        "scaleZ": 0.825000167
+        "scaleX": 0.825,
+        "scaleY": 0.825,
+        "scaleZ": 0.825
       },
       "Nickname": "",
       "Description": "",
@@ -12258,7 +12258,7 @@
           "BackURL": "https://flipper83.github.io/tts-assets/jantar-mantar/decks/d_a_back_a580c6e9.png",
           "NumWidth": 5,
           "NumHeight": 1,
-          "BackIsHidden": false,
+          "BackIsHidden": true,
           "UniqueBack": false,
           "Type": 0
         }
@@ -12316,7 +12316,7 @@
               "BackURL": "https://flipper83.github.io/tts-assets/jantar-mantar/decks/d_a_back_a580c6e9.png",
               "NumWidth": 5,
               "NumHeight": 1,
-              "BackIsHidden": false,
+              "BackIsHidden": true,
               "UniqueBack": false,
               "Type": 0
             }
@@ -12374,7 +12374,7 @@
               "BackURL": "https://flipper83.github.io/tts-assets/jantar-mantar/decks/d_a_back_a580c6e9.png",
               "NumWidth": 5,
               "NumHeight": 1,
-              "BackIsHidden": false,
+              "BackIsHidden": true,
               "UniqueBack": false,
               "Type": 0
             }
@@ -12432,7 +12432,7 @@
               "BackURL": "https://flipper83.github.io/tts-assets/jantar-mantar/decks/d_a_back_a580c6e9.png",
               "NumWidth": 5,
               "NumHeight": 1,
-              "BackIsHidden": false,
+              "BackIsHidden": true,
               "UniqueBack": false,
               "Type": 0
             }
@@ -12490,7 +12490,7 @@
               "BackURL": "https://flipper83.github.io/tts-assets/jantar-mantar/decks/d_a_back_a580c6e9.png",
               "NumWidth": 5,
               "NumHeight": 1,
-              "BackIsHidden": false,
+              "BackIsHidden": true,
               "UniqueBack": false,
               "Type": 0
             }
@@ -12548,7 +12548,7 @@
               "BackURL": "https://flipper83.github.io/tts-assets/jantar-mantar/decks/d_a_back_a580c6e9.png",
               "NumWidth": 5,
               "NumHeight": 1,
-              "BackIsHidden": false,
+              "BackIsHidden": true,
               "UniqueBack": false,
               "Type": 0
             }
@@ -12614,7 +12614,7 @@
           "BackURL": "https://flipper83.github.io/tts-assets/jantar-mantar/decks/d_b_back_a580c6e9.png",
           "NumWidth": 5,
           "NumHeight": 1,
-          "BackIsHidden": false,
+          "BackIsHidden": true,
           "UniqueBack": false,
           "Type": 0
         }
@@ -12672,7 +12672,7 @@
               "BackURL": "https://flipper83.github.io/tts-assets/jantar-mantar/decks/d_b_back_a580c6e9.png",
               "NumWidth": 5,
               "NumHeight": 1,
-              "BackIsHidden": false,
+              "BackIsHidden": true,
               "UniqueBack": false,
               "Type": 0
             }
@@ -12730,7 +12730,7 @@
               "BackURL": "https://flipper83.github.io/tts-assets/jantar-mantar/decks/d_b_back_a580c6e9.png",
               "NumWidth": 5,
               "NumHeight": 1,
-              "BackIsHidden": false,
+              "BackIsHidden": true,
               "UniqueBack": false,
               "Type": 0
             }
@@ -12788,7 +12788,7 @@
               "BackURL": "https://flipper83.github.io/tts-assets/jantar-mantar/decks/d_b_back_a580c6e9.png",
               "NumWidth": 5,
               "NumHeight": 1,
-              "BackIsHidden": false,
+              "BackIsHidden": true,
               "UniqueBack": false,
               "Type": 0
             }
@@ -12846,7 +12846,7 @@
               "BackURL": "https://flipper83.github.io/tts-assets/jantar-mantar/decks/d_b_back_a580c6e9.png",
               "NumWidth": 5,
               "NumHeight": 1,
-              "BackIsHidden": false,
+              "BackIsHidden": true,
               "UniqueBack": false,
               "Type": 0
             }
@@ -12904,7 +12904,7 @@
               "BackURL": "https://flipper83.github.io/tts-assets/jantar-mantar/decks/d_b_back_a580c6e9.png",
               "NumWidth": 5,
               "NumHeight": 1,
-              "BackIsHidden": false,
+              "BackIsHidden": true,
               "UniqueBack": false,
               "Type": 0
             }
